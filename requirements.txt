@@ -3,3 +3,4 @@ psutil
 dask[distributed]
 networkx
 pytest
+scikit-learn
