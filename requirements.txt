@@ -1,0 +1,5 @@
+numpy
+psutil
+dask[distributed]
+networkx
+pytest
