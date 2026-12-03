@@ -1,0 +1,4 @@
+experiment,mode,scheduling,workers_requested,chunk_size,execution_time_s,communication_overhead_s,completed_tasks,failed_tasks,workers_active,imbalance_ratio,mean_busy_s,max_busy_s,min_busy_s,balance_efficiency,nodes,avg_degree
+static_dynamic_comparison,Sequential,Dynamic,1,150,0.0091,0.0,524,0,1,1.0,0.0069,0.0069,0.0069,1.0,1200,4
+static_dynamic_comparison,Multi-Core,Static,2,150,0.0323,0.0182,524,0,2,1.0668,0.005015,0.00535,0.00468,0.937383,1200,4
+static_dynamic_comparison,Multi-Core,Dynamic,2,150,0.0796,0.0485,524,0,2,1.033613,0.00952,0.00984,0.0092,0.96748,1200,4

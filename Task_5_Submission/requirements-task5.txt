@@ -1,0 +1,4 @@
+# Additional Task 5 tooling dependencies.
+# The original project must also have its own requirements.txt installed.
+matplotlib
+pytest
