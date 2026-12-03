@@ -1,0 +1,12 @@
+{
+  "task_count": 8,
+  "results_match": true,
+  "completed_tasks": 8,
+  "failed_attempts": 1,
+  "recovered_tasks": 1,
+  "logs": [
+    "Task #4 failed (attempt 1): Simulated worker failure on task #4",
+    "Rescheduling task #4 (retry #1)...",
+    "Task #4 recovered on attempt 2."
+  ]
+}

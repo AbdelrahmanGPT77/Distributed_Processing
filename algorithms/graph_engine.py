@@ -439,7 +439,7 @@ def run_graph(
 
     rec = _Recorder()
     workers = 1 if config.mode == "Sequential" else max(1, config.num_workers)
-    static = str(config.scheduling_type).lower().startswith("static")
+    static = (str(config.scheduling_type).lower().startswith("static") or not bool(config.enable_load_balancing))
     stage_time: Dict[str, float] = {}
     setup_time = 0.0
     pr_bytes_per_iter = 0
